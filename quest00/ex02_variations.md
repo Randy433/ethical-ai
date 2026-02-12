@@ -17,3 +17,4 @@ def is_palindrome(text):
 
 user_input = input()
 print(is_palindrome(user_input))
+
