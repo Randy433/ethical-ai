@@ -1,6 +1,9 @@
 1.1 I have AI for coding to learn and solve some problem after attempting it myself
+
 1.2 Yes
+
 1.3 Yes
+
 1.4 I will try solve the problem myself
 
 2 Learner B: uses AI as a learning amplifier

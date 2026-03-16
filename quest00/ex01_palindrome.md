@@ -33,4 +33,4 @@ Step 3 Reflection
 
 I learn how to start using python
 My understanding getting better than before
-Yes I can now write similar funtions
+Yes I can now write similar functions
